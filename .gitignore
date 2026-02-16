@@ -1,0 +1,4 @@
+build/
+*.o
+*.a
+equity_curve.csv
