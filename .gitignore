@@ -2,3 +2,4 @@ build/
 *.o
 *.a
 equity_curve.csv
+__pycache__/
